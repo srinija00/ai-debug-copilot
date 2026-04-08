@@ -45,8 +45,9 @@ FORMAT:
 
     url = "https://openrouter.ai/api/v1/chat/completions"
 
+    
     headers = {
-        "Authorization": "Bearer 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",
+        "Authorization": f"Bearer {st.secrets['OPENROUTER_API_KEY']}",
         "Content-Type": "application/json"
     }
 
